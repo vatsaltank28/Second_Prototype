@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-app-bg: #F8F9FA;
+  --color-app-border: #E5E7EB;
+  --color-app-text-main: #1A1A1A;
+  --color-app-text-muted: #6B7280;
+  
+  --color-category-action: #2563EB;
+  --color-category-problem: #EF4444;
+  --color-category-decision: #10B981;
+  --color-category-discussion: #8B5CF6;
+}
+
+@layer base {
+  body {
+    @apply bg-app-bg text-app-text-main font-sans antialiased;
+  }
+}
+
+.markdown-body {
+  @apply text-inherit;
+}
+
+.markdown-body p {
+  @apply mb-2 last:mb-0;
+}
+
+.markdown-body ul {
+  @apply list-disc ml-4 mb-2;
+}
+
+.markdown-body ol {
+  @apply list-decimal ml-4 mb-2;
+}
